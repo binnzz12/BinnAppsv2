@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BinnApps - Marketplace Aplikasi Premium dengan Sistem Realtime</title>
+    <meta name="description" content="Platform marketplace digital untuk jual beli aplikasi premium. Sistem pembayaran realtime DANA, fitur seller & reseller profesional. Transaksi aman dan cepat.">
+    <meta name="keywords" content="marketplace aplikasi, binnApps, aplikasi premium, netflix, spotify, seller, reseller, pembayaran realtime, dana">
+    
+    <meta property="og:title" content="BinnApps - Marketplace Aplikasi Premium dengan Sistem Realtime">
+    <meta property="og:description" content="Platform marketplace digital dengan sistem pembayaran realtime, fitur seller & reseller profesional.">
+    
+    <meta name="twitter:title" content="BinnApps - Marketplace Aplikasi Premium dengan Sistem Realtime">
+    <meta name="twitter:description" content="Platform marketplace digital dengan sistem pembayaran realtime, fitur seller & reseller profesional.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #8b5cf6;
+            --secondary-color: #6366f1;
+            --accent-color: #06b6d4;
+            --bg-light: #f5f3ff;
+            --text-dark: #1e1b4b;
+            --text-muted: #6b7280;
+            --neon-purple: #a855f7;
+            --neon-blue: #3b82f6;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply font-sans antialiased;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-bold text-[var(--text-dark)];
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg font-semibold hover:bg-[var(--secondary-color)] transition-all duration-300 shadow-lg hover:shadow-xl;
+        }
+        
+        .btn-outline {
+            @apply px-6 py-3 border-2 border-[var(--primary-color)] text-[var(--primary-color)] rounded-lg font-semibold hover:bg-[var(--primary-color)] hover:text-white transition-all duration-300;
+        }
+        
+        .card {
+            @apply bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300;
+        }
+    }
+
+    @layer utilities {
+        .gradient-bg {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 50%, #06b6d4 100%);
+        }
+        .gradient-neon {
+            background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%);
+        }
+    }
+    </style>
+
+</head>
+<body class="bg-gray-50">
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Promo.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Features.js"></script>
+    <script type="text/babel" src="components/PopularApps.js"></script>
+    <script type="text/babel" src="components/HowItWorks.js"></script>
+    <script type="text/babel" src="components/Testimonials.js"></script>
+    <script type="text/babel" src="components/SellerCTA.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
